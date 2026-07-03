@@ -1,0 +1,7 @@
+You still need two PNG icons for the PWA manifest:
+  - /public/icon-192.png  (192x192)
+  - /public/icon-512.png  (512x512)
+
+Quickest way: design a simple sticker/logo mark in Canva or Figma, export both
+sizes, and drop them in this /public folder replacing this file. Without them
+the app still works, but browsers won't show a proper icon when installed.
